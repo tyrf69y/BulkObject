@@ -1,0 +1,20 @@
+Package: BulkObject
+Type: Package
+Title: Align and Manage Bulk RNA Sample Data
+Version: 0.5.0
+Authors@R: person("Package", "Maintainer",
+    email = "maintainer@example.com",
+    role = c("aut", "cre"))
+Description: Creates a lightweight object for storing FPKM, count, group,
+    survival, and phenotype data with a consistent sample order. Datasets
+    may contain different samples. Missing samples can be retained or removed
+    when data are extracted.
+License: MIT + file LICENSE
+Encoding: UTF-8
+LazyData: true
+RoxygenNote: 7.3.2
+Depends: R (>= 3.5.0)
+NeedsCompilation: no
+Packaged: 2026-06-22 03:05:45 UTC; CodexSandboxOffline
+Author: Package Maintainer [aut, cre]
+Maintainer: Package Maintainer <maintainer@example.com>
